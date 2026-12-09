@@ -1,6 +1,6 @@
 ## Hi, I'm Ivan 👋
 
-**L3 IT Support Specialist** · 7 years in enterprise IT support at HCL for global pharma and chemical companies (Novo Nordisk, Merck, Takeda, Elanco, now BASF) · Multilingual: 🇧🇬 Bulgarian · 🇬🇧 English · 🇷🇺 Russian
+**IT Support Specialist** · 7 years in enterprise IT support at HCL for global pharma and chemical companies (Novo Nordisk, Merck, Takeda, Elanco, now BASF) · Multilingual: 🇧🇬 Bulgarian · 🇬🇧 English · 🇷🇺 Russian
 
 I solve problems for users every day, and I build small tools that remove everyday friction, for my team and for my family. I'm open to new opportunities.
 
