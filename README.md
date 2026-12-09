@@ -1,6 +1,6 @@
 ## Hi, I'm Ivan 👋
 
-**L3 IT Support Specialist** · 7 years in enterprise support (HCL, pharma sector) · Multilingual: 🇧🇬 Bulgarian · 🇬🇧 English · 🇷🇺 Russian
+**L3 IT Support Specialist** · 7 years in enterprise IT support at HCL for global pharma and chemical companies (Novo Nordisk, Merck, Takeda, Elanco, now BASF) · Multilingual: 🇧🇬 Bulgarian · 🇬🇧 English · 🇷🇺 Russian
 
 I solve problems for users every day, and I build small tools that remove everyday friction, for my team and for my family. I'm open to new opportunities.
 
@@ -29,7 +29,7 @@ OBS and Twitch keys, live tiles, a Twitch chat tab, editors on the phone and the
 
 ### 🤖 How these were built
 
-Most of these apps were programmed by AI, but designed and tested by me. I don't write code myself. I decide how each app should work and I handle all the testing. I use **Claude Chat** as a consultant and architect to plan the structure, and **Claude Code** to write the code.
+All of these apps are collaboration projects between me and AI ([Claude](https://claude.ai)). I don't write code myself. I bring the idea, decide how each app should work and look, and make the product decisions. Claude helps plan the structure, writes the code and runs most of the tests. I use the apps every day and say what to change next.
 
 ### ☕ Support
 
