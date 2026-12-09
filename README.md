@@ -20,12 +20,9 @@ OBS and Twitch keys, live tiles, a Twitch chat tab, editors on the phone and the
 | [**kopche**](https://github.com/spirtosan/kopche) | Free Stream Deck from old Android phones: a Windows tray app plus an Android deck app (sound, media, apps, OBS, Twitch, live tiles) | C# · .NET · Kotlin · Jetpack Compose |
 | [**shu-nutrition-calc**](https://github.com/spirtosan/shu-nutrition-calc) | Meal nutrition calculator with food diary in BG, RU and EN | Python · CustomTkinter |
 | [**4shu**](https://github.com/spirtosan/4shu) | Private, self-hosted encrypted messenger for families and small groups, with WebRTC audio/video calls | Kotlin · Node.js |
-| [**it-support-tracker**](https://github.com/spirtosan/it-support-tracker) | Real-time schedule and status tracker for IT support teams across several locations | JavaScript |
-| [**shuremind**](https://github.com/spirtosan/shuremind) | Offline-first Android reminder app built so the user never has to remember anything | Kotlin · Jetpack Compose |
+| [**mobilevault**](https://github.com/spirtosan/mobilevault) | Android password vault with strong offline encryption and optional zero-knowledge backups to your own server | Kotlin · Python |
+| [**smartremind**](https://github.com/spirtosan/smartremind) | Android reminder app: say it in plain words and AI (DeepSeek or Gemini) turns it into the right reminder | Kotlin · Jetpack Compose |
 | [**fastmute**](https://github.com/spirtosan/fastmute) | Per-app volume mixer for Windows with one-click mute of everything except your call app | Python |
-| [**shu-personal-diary**](https://github.com/spirtosan/shu-personal-diary) | Encrypted personal diary (AES-256-GCM) with no cloud, packaged as a single exe | Python |
-| [**shu-pass-vault**](https://github.com/spirtosan/shu-pass-vault) | Personal password vault | Python |
-| [**mobilevault**](https://github.com/spirtosan/mobilevault) | Android password vault based on Shu PassVault, with offline encryption and zero-knowledge backups | Kotlin |
 
 ### 🤖 How these were built
 
